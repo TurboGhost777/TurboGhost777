@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="TurboGhost777: an anime-style archer drawing a glowing bow in front of the moon, above Table Mountain and a city of server racks" width="100%">
+  <img src="./assets/banner.svg?v=2" alt="TurboGhost777: an anime-style archer drawing a glowing bow in front of the moon, above Table Mountain and a city of server racks" width="100%">
 </p>
 
 <p align="center">
