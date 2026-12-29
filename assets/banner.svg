@@ -1,88 +1,150 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
   <title id="title">TurboGhost777 banner</title>
-  <desc id="desc">A dark home lab scene with a server rack, blinking status lights and data flowing across a network.</desc>
+  <desc id="desc">An anime-style archer draws a glowing bow in front of the moon, above Table Mountain and a city of server racks. A game status window shows the name TurboGhost777.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="1" stop-color="#151a3a"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#150d38"/>
+      <stop offset=".5" stop-color="#53278a"/>
+      <stop offset=".8" stop-color="#d9558f"/>
+      <stop offset="1" stop-color="#ffab7a"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="1" stop-color="#a78bfa"/>
+    <linearGradient id="mountain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a3191"/>
+      <stop offset="1" stop-color="#a8478f"/>
     </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
-    </pattern>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="2.5" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <linearGradient id="trail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity="0"/>
+      <stop offset="1" stop-color="#e6fdff"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset=".55" stop-color="#ffe9c9" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffb3d1" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-400%" width="180%" height="900%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <clipPath id="frame"><rect width="1000" height="340" rx="18"/></clipPath>
+    <path id="petal" d="M0 0Q7 -8 14 -2Q10 7 0 0Z" fill="#ffc2dc"/>
+    <!-- Positions live on outer groups: a CSS transform would replace a transform attribute on the same element -->
     <style>
-      .led { animation: blink 1.6s infinite; }
-      .l2 { animation-delay: .3s; } .l3 { animation-delay: .7s; } .l4 { animation-delay: 1.1s; }
-      .l5 { animation-delay: .5s; } .l6 { animation-delay: .9s; }
-      @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: .15; } }
-      .packet { animation: flow 3.2s linear infinite; }
-      .p2 { animation-delay: 1.1s; } .p3 { animation-delay: 2.2s; }
-      @keyframes flow { 0% { stroke-dashoffset: 520; opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-      .title { font: 700 46px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #f8fafc; }
-      .sub { font: 400 20px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #94a3b8; }
-      .cursor { animation: cur 1s steps(1) infinite; }
-      @keyframes cur { 50% { opacity: 0; } }
-      .float { animation: float 6s ease-in-out infinite; }
-      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
-      @media (prefers-reduced-motion: reduce) { .led, .packet, .cursor, .float { animation: none; } }
+      text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+      .name { font-size: 47px; font-weight: 700; fill: #ffffff; }
+      .key { font-size: 21px; font-weight: 700; fill: #67e8f9; }
+      .val { font-size: 21px; fill: #eef2ff; }
+      .led { animation: blink 1.8s infinite; }
+      .d2 { animation-delay: .6s; } .d3 { animation-delay: 1.2s; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+      .star { animation: blink 4s ease-in-out infinite; }
+      .cloth { animation: sway 2.4s ease-in-out infinite; }
+      @keyframes sway { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(7deg); } }
+      .nocked { animation: nocked 5s linear infinite; }
+      @keyframes nocked { 0% { opacity: 0; } 22% { opacity: 1; } 60% { opacity: 1; } 60.5%, 100% { opacity: 0; } }
+      .shot { opacity: 0; animation: shot 5s linear infinite; }
+      @keyframes shot { 0%, 60% { transform: translateX(0); opacity: 0; } 60.5% { opacity: 1; } 68% { transform: translateX(330px); opacity: 1; } 68.5%, 100% { transform: translateX(330px); opacity: 0; } }
+      .fall { animation: fall 12s linear infinite; }
+      .f2 { animation-delay: -3s; } .f3 { animation-delay: -6s; } .f4 { animation-delay: -9s; }
+      @keyframes fall { from { transform: translate(60px, -30px) rotate(0deg); } to { transform: translate(-170px, 370px) rotate(420deg); } }
+      @media (prefers-reduced-motion: reduce) { .led, .star, .cloth, .nocked, .shot, .fall { animation: none; } }
     </style>
   </defs>
 
-  <rect width="1000" height="260" rx="18" fill="url(#bg)"/>
-  <rect width="1000" height="260" rx="18" fill="url(#grid)"/>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="340" fill="url(#sky)"/>
+    <g fill="#ffffff">
+      <circle class="star" cx="520" cy="42" r="2"/><circle class="star d2" cx="570" cy="96" r="1.6"/>
+      <circle class="star d3" cx="610" cy="28" r="1.8"/><circle class="star d2" cx="868" cy="36" r="2.2"/>
+      <circle class="star" cx="930" cy="88" r="1.6"/><circle class="star d3" cx="966" cy="30" r="1.8"/>
+      <circle class="star d2" cx="490" cy="130" r="1.6"/><circle class="star" cx="300" cy="22" r="1.8"/>
+      <circle class="star d3" cx="120" cy="24" r="1.6"/>
+    </g>
 
-  <!-- Server rack -->
-  <g class="float" transform="translate(70 40)">
-    <rect x="0" y="0" width="150" height="180" rx="10" fill="#1e2547" stroke="#334155" stroke-width="2"/>
-    <g fill="#0f1430" stroke="#2c355f">
-      <rect x="12" y="14" width="126" height="30" rx="4"/>
-      <rect x="12" y="54" width="126" height="30" rx="4"/>
-      <rect x="12" y="94" width="126" height="30" rx="4"/>
-      <rect x="12" y="134" width="126" height="30" rx="4"/>
+    <!-- Moon -->
+    <circle cx="730" cy="128" r="165" fill="url(#halo)"/>
+    <circle cx="730" cy="128" r="104" fill="#fff1d6"/>
+    <g fill="#f6dcb8"><circle cx="672" cy="98" r="15"/><circle cx="782" cy="72" r="10"/><circle cx="796" cy="160" r="13"/></g>
+
+    <!-- Devil's Peak, Table Mountain and Lion's Head -->
+    <path d="M0 290L300 270L470 250L530 214L556 186L584 216L606 206L618 184L842 180L856 206L884 226L914 192L936 220L1000 246V340H0Z" fill="url(#mountain)"/>
+
+    <!-- City of server racks -->
+    <g fill="#1d1240">
+      <path d="M0 296H70V280H150V304H240V286H330V300H420V288H500V262H560V284H610V340H0Z"/>
+      <path d="M850 340V270H905V292H950V256H1000V340Z"/>
     </g>
-    <g fill="#334155">
-      <rect x="24" y="26" width="60" height="6" rx="3"/>
-      <rect x="24" y="66" width="60" height="6" rx="3"/>
-      <rect x="24" y="106" width="60" height="6" rx="3"/>
-      <rect x="24" y="146" width="60" height="6" rx="3"/>
+    <path d="M640 256H820V340H640Z" fill="#0d0a22"/>
+    <path d="M632 250H828V260H632Z" fill="#17113a"/>
+    <g fill="#241a52">
+      <path d="M652 270H808V286H652ZM652 294H808V310H652ZM652 318H808V334H652Z"/>
+      <path d="M508 274H552V282H508ZM508 290H552V298H508ZM508 306H552V314H508ZM858 282H897V290H858ZM858 298H897V306H858ZM958 268H994V276H958ZM958 284H994V292H958ZM958 300H994V308H958Z"/>
     </g>
-    <g filter="url(#glow)">
-      <circle class="led" cx="110" cy="29" r="4" fill="#22c55e"/>
-      <circle class="led l2" cx="124" cy="29" r="4" fill="#22d3ee"/>
-      <circle class="led l3" cx="110" cy="69" r="4" fill="#22c55e"/>
-      <circle class="led l4" cx="124" cy="69" r="4" fill="#f59e0b"/>
-      <circle class="led l5" cx="110" cy="109" r="4" fill="#22c55e"/>
-      <circle class="led l6" cx="124" cy="109" r="4" fill="#a78bfa"/>
-      <circle class="led l2" cx="110" cy="149" r="4" fill="#22c55e"/>
-      <circle class="led l4" cx="124" cy="149" r="4" fill="#22d3ee"/>
+    <g fill="#4ade80">
+      <circle class="led" cx="780" cy="278" r="3"/><circle class="led d2" cx="780" cy="302" r="3"/><circle class="led d3" cx="780" cy="326" r="3"/>
+      <circle class="led d2" cx="545" cy="278" r="2"/><circle class="led" cx="545" cy="294" r="2"/><circle class="led d3" cx="890" cy="286" r="2"/>
+      <circle class="led" cx="987" cy="272" r="2"/><circle class="led d3" cx="987" cy="288" r="2"/>
+    </g>
+    <g fill="#67e8f9">
+      <circle class="led d3" cx="793" cy="278" r="3"/><circle class="led" cx="793" cy="302" r="3"/><circle class="led d2" cx="793" cy="326" r="3"/>
+      <circle class="led d2" cx="545" cy="310" r="2"/><circle class="led" cx="890" cy="302" r="2"/><circle class="led d2" cx="987" cy="304" r="2"/>
+    </g>
+
+    <!-- Archer: origin is between the feet -->
+    <g transform="translate(722 250) scale(1.28)">
+      <g transform="translate(-8 -100)">
+        <g class="cloth">
+          <path d="M6 -4Q-22 -16 -44 -4T-88 -8Q-70 2 -50 8T4 8Z" fill="#e5383b"/>
+          <path d="M2 2Q-20 4 -36 14T-70 20Q-54 26 -38 24T4 10Z" fill="#b3202c"/>
+        </g>
+      </g>
+      <g transform="translate(-4 -66)">
+        <g class="cloth d2"><path d="M8 -6Q-14 6 -30 28T-56 48Q-34 52 -18 44L-8 50L10 14Z" fill="#17102f"/></g>
+      </g>
+      <g fill="none" stroke="#0b0820" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 -58L20 -30L27 -3H34" stroke-width="12"/>
+        <path d="M-3 -58L-16 -30L-29 -3H-23" stroke-width="12"/>
+        <path d="M-9 -93L-36 -97L-9 -99" stroke-width="9"/>
+        <path d="M8 -95L52 -98" stroke-width="9"/>
+      </g>
+      <path d="M-15 -101Q0 -108 15 -101L10 -54H-10Z" fill="#0b0820"/>
+      <!-- Head with windswept hair -->
+      <path d="M-9 -125Q-9 -107 3 -106Q13 -108 13 -122Z" fill="#0b0820"/>
+      <path d="M15 -119L12 -131L18 -133L7 -139L8 -147L-3 -141L-14 -146L-13 -138L-26 -138L-18 -131L-29 -125L-17 -123L-23 -113L-10 -115L-6 -121L2 -124L6 -118L9 -125Z" fill="#0b0820"/>
+      <path d="M7 -117L13 -118" stroke="#67e8f9" stroke-width="2.6" stroke-linecap="round"/>
+      <!-- Bow -->
+      <path d="M34 -160Q40 -148 46 -136Q62 -98 46 -60Q40 -48 34 -36" fill="none" stroke="#0b0820" stroke-width="6" stroke-linecap="round"/>
+      <path d="M36 -157Q43 -146 48 -135Q63 -98 48 -61Q43 -50 36 -39" fill="none" stroke="#22b8d6" stroke-width="2" stroke-linecap="round"/>
+      <path d="M34 -160L-8 -99L34 -36" fill="none" stroke="#0891b2" stroke-width="1.6"/>
+      <g class="nocked" filter="url(#glow)">
+        <path d="M-8 -98.500L62 -97.500" stroke="#22d3ee" stroke-width="3.500"/>
+        <path d="M76 -98L60 -104L64 -98L60 -92Z" fill="#22d3ee"/>
+      </g>
+    </g>
+    <g transform="translate(800 124.500)">
+      <g class="shot" filter="url(#glow)">
+        <path d="M-120 -1.500H0V1.500H-120Z" fill="url(#trail)"/>
+        <path d="M18 0L-4 -8L2 0L-4 8Z" fill="#e6fdff"/>
+      </g>
+    </g>
+
+    <!-- Petals -->
+    <g transform="translate(600 0)"><g class="fall"><use href="#petal"/></g></g>
+    <g transform="translate(980 0)"><g class="fall f2"><use href="#petal"/></g></g>
+    <g transform="translate(700 0)"><g class="fall f3"><use href="#petal"/></g></g>
+    <g transform="translate(900 0)"><g class="fall f4"><use href="#petal"/></g></g>
+
+    <!-- Status window -->
+    <g transform="translate(34 46)">
+      <path d="M16 0H444L460 16V232L444 248H16L0 232V16Z" fill="#0b1030" fill-opacity=".9" stroke="#67e8f9" stroke-width="2"/>
+      <path d="M-5 40V12L12 -5H60M465 208V236L448 253H400" fill="none" stroke="#67e8f9" stroke-width="4"/>
+      <text class="name" x="26" y="62">TurboGhost777</text>
+      <path d="M26 82H434" stroke="#67e8f9" stroke-opacity=".4" stroke-width="2"/>
+      <text class="key" x="26" y="118">Class</text><text class="val" x="122" y="118">Azure Administrator</text>
+      <text class="key" x="26" y="150">Base</text><text class="val" x="122" y="150">Proxmox home lab</text>
+      <text class="key" x="26" y="182">Region</text><text class="val" x="122" y="182">Cape Town, South Africa</text>
+      <text class="key" x="26" y="219">HP</text>
+      <path d="M66 205H226V219H66Z" fill="#2a1836"/><path d="M66 205H218L210 219H66Z" fill="#fb5b72"/>
+      <text class="key" x="244" y="219">MP</text>
+      <path d="M288 205H434V219H288Z" fill="#14244a"/><path d="M288 205H406L398 219H288Z" fill="#4f8dfd"/>
     </g>
   </g>
-
-  <!-- Network links -->
-  <g fill="none" stroke-linecap="round">
-    <path d="M220 90 C 300 40, 360 40, 420 70" stroke="#334155" stroke-width="2"/>
-    <path d="M220 130 C 300 130, 360 130, 420 130" stroke="#334155" stroke-width="2"/>
-    <path d="M220 170 C 300 220, 360 220, 420 190" stroke="#334155" stroke-width="2"/>
-    <path class="packet" d="M220 90 C 300 40, 360 40, 420 70" stroke="url(#accent)" stroke-width="3" stroke-dasharray="30 490" filter="url(#glow)"/>
-    <path class="packet p2" d="M220 130 C 300 130, 360 130, 420 130" stroke="url(#accent)" stroke-width="3" stroke-dasharray="30 490" filter="url(#glow)"/>
-    <path class="packet p3" d="M220 170 C 300 220, 360 220, 420 190" stroke="url(#accent)" stroke-width="3" stroke-dasharray="30 490" filter="url(#glow)"/>
-  </g>
-  <g fill="#22d3ee" filter="url(#glow)">
-    <circle cx="420" cy="70" r="5"/>
-    <circle cx="420" cy="130" r="5"/>
-    <circle cx="420" cy="190" r="5"/>
-  </g>
-
-  <!-- Text -->
-  <text class="title" x="460" y="118">TurboGhost777<tspan class="cursor" fill="#22d3ee">_</tspan></text>
-  <rect x="462" y="134" width="300" height="4" rx="2" fill="url(#accent)"/>
-  <text class="sub" x="460" y="172">Home lab tinkerer · Linux · Self-hosting</text>
-  <text class="sub" x="460" y="202" font-size="16">Cape Town, South Africa</text>
 </svg>

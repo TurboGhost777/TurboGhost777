@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" role="img" aria-labelledby="title">
+  <title id="title">Solo Leveling, The Eminence in Shadow, Fullmetal Alchemist: Brotherhood, Mobile Suit Gundam: Iron-Blooded Orphans, Shangri-La Frontier</title>
+  <defs>
+    <linearGradient id="solo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2a6b"/><stop offset="1" stop-color="#0a0f26"/></linearGradient>
+    <linearGradient id="shadow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b1a5c"/><stop offset="1" stop-color="#120a1f"/></linearGradient>
+    <linearGradient id="fma" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a1f1f"/><stop offset="1" stop-color="#220a0a"/></linearGradient>
+    <linearGradient id="ibo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#31506e"/><stop offset="1" stop-color="#0d1722"/></linearGradient>
+    <linearGradient id="slf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f6b62"/><stop offset="1" stop-color="#07211f"/></linearGradient>
+    <g id="dagger">
+      <path d="M0 -58Q12 -26 7 14H-7Q-12 -26 0 -58Z" fill="#dbe7ff"/>
+      <path d="M0 -50V14" stroke="#7aa2ff" stroke-width="2"/>
+      <path d="M-15 16H15" stroke="#5b7cfa" stroke-width="7" stroke-linecap="round"/>
+      <path d="M0 20V46" stroke="#28325f" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <style>
+      text { font: 700 21px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #f8fafc; }
+      .aura { animation: aura 3s ease-in-out infinite; }
+      @keyframes aura { 0%, 100% { opacity: .25; } 50% { opacity: .75; } }
+      .spin { animation: spin 40s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) { .aura, .spin { animation: none; } }
+    </style>
+  </defs>
+
+  <!-- Solo Leveling: twin daggers -->
+  <g>
+    <rect width="184" height="310" rx="14" fill="url(#solo)"/>
+    <g transform="translate(92 106)">
+      <path class="aura" d="M0 -84Q20 -50 46 -58Q40 -24 66 4Q44 14 48 50Q20 44 0 66Q-20 44 -48 50Q-44 14 -66 4Q-40 -24 -46 -58Q-20 -50 0 -84Z" fill="#4f6df5"/>
+      <use href="#dagger" transform="rotate(38)"/>
+      <use href="#dagger" transform="rotate(-38)"/>
+    </g>
+    <text x="16" y="230">Solo<tspan x="16" dy="27">Leveling</tspan></text>
+  </g>
+
+  <!-- The Eminence in Shadow: a cloaked figure under the moon -->
+  <g transform="translate(204 0)">
+    <rect width="184" height="310" rx="14" fill="url(#shadow)"/>
+    <circle cx="92" cy="92" r="58" fill="#c9a4f5"/>
+    <circle class="aura" cx="92" cy="92" r="68" fill="none" stroke="#a855f7" stroke-width="5"/>
+    <path d="M92 52Q112 62 111 88Q134 104 142 176H42Q50 104 73 88Q72 62 92 52Z" fill="#150b24"/>
+    <path d="M92 64Q103 72 101 90L92 98L83 90Q81 72 92 64Z" fill="#2b1646"/>
+    <path d="M85 81L90 83M99 81L94 83" stroke="#e9d5ff" stroke-width="3" stroke-linecap="round"/>
+    <text x="16" y="230">The Eminence<tspan x="16" dy="27">in Shadow</tspan></text>
+  </g>
+
+  <!-- Fullmetal Alchemist: Brotherhood: an alchemy circle -->
+  <g transform="translate(408 0)">
+    <rect width="184" height="310" rx="14" fill="url(#fma)"/>
+    <g transform="translate(92 106)">
+      <g class="spin" fill="none" stroke="#f6c667" stroke-width="3" stroke-linejoin="round">
+        <circle r="66"/><circle r="57"/>
+        <path d="M0 -57L49.4 28.5H-49.4Z"/>
+        <path d="M0 57L49.4 -28.5H-49.4Z"/>
+        <circle r="28"/>
+      </g>
+      <circle class="aura" r="12" fill="#ff6b4a"/>
+    </g>
+    <text x="16" y="230">Fullmetal<tspan x="16" dy="27">Alchemist:</tspan><tspan x="16" dy="27">Brotherhood</tspan></text>
+  </g>
+
+  <!-- Iron-Blooded Orphans: a mech head -->
+  <g transform="translate(612 0)">
+    <rect width="184" height="310" rx="14" fill="url(#ibo)"/>
+    <g transform="translate(92 112)" stroke-linejoin="round">
+      <path d="M-6 -36L-62 -74L-24 -22ZM6 -36L62 -74L24 -22Z" fill="#f4c542"/>
+      <path d="M-34 -28Q0 -54 34 -28L42 14L24 46H-24L-42 14Z" fill="#e8eef5"/>
+      <path d="M-42 -8L-54 0V26L-40 32ZM42 -8L54 0V26L40 32Z" fill="#3c6fa8"/>
+      <path d="M-9 -48H9L6 -22H-6Z" fill="#d93a3a"/>
+      <path d="M-32 -6L-6 4V14L-28 8ZM32 -6L6 4V14L28 8Z" fill="#14202e"/>
+      <path class="aura" d="M-28 -2L-8 6V11L-25 6ZM28 -2L8 6V11L25 6Z" fill="#7dfc9a"/>
+      <path d="M-13 28H13L8 46H-8Z" fill="#d93a3a"/>
+    </g>
+    <text x="16" y="230">Gundam:<tspan x="16" dy="27">Iron-Blooded</tspan><tspan x="16" dy="27">Orphans</tspan></text>
+  </g>
+
+  <!-- Shangri-La Frontier: a rabbit and a game controller's buttons -->
+  <g transform="translate(816 0)">
+    <rect width="184" height="310" rx="14" fill="url(#slf)"/>
+    <g transform="translate(92 118)">
+      <path d="M-14 -20Q-40 -58 -28 -84Q-6 -72 -2 -24ZM14 -20Q40 -58 28 -84Q6 -72 2 -24Z" fill="#f1f5f9"/>
+      <path d="M-14 -30Q-28 -56 -24 -70Q-12 -58 -8 -30ZM14 -30Q28 -56 24 -70Q12 -58 8 -30Z" fill="#f59fb0"/>
+      <ellipse cy="12" rx="42" ry="38" fill="#f1f5f9"/>
+      <path d="M-26 0L-8 8M26 0L8 8" stroke="#0b2a28" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="-16" cy="13" r="5" fill="#d93a3a"/><circle cx="16" cy="13" r="5" fill="#d93a3a"/>
+      <path d="M0 22V28M-8 32Q-4 34 0 28Q4 34 8 32" fill="none" stroke="#0b2a28" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g class="aura" fill="#5eead4"><rect x="22" y="40" width="10" height="10"/><rect x="152" y="66" width="8" height="8"/><rect x="28" y="150" width="7" height="7"/><rect x="146" y="152" width="11" height="11"/></g>
+    <text x="16" y="230">Shangri-La<tspan x="16" dy="27">Frontier</tspan></text>
+  </g>
+</svg>
