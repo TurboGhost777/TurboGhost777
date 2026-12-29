@@ -35,6 +35,16 @@
 
 ### 🧰 Tech I work with
 
+**At work**
+
+<p>
+  <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge" alt="Microsoft Azure">
+  <img src="https://img.shields.io/badge/Active%20Directory-On--prem%20%26%20hybrid-0067B8?style=for-the-badge" alt="Active Directory, on-prem and hybrid">
+  <img src="https://img.shields.io/badge/Microsoft%20Entra%20ID-0F6CBD?style=for-the-badge" alt="Microsoft Entra ID">
+  <img src="https://img.shields.io/badge/Windows%20Server-2012%20to%202025-0067B8?style=for-the-badge" alt="Windows Server 2012 to 2025">
+  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-A4262C?style=for-the-badge" alt="Microsoft SQL Server">
+</p>
+
 **Home lab**
 
 <p>
@@ -46,10 +56,9 @@
   <img src="https://img.shields.io/badge/Gitea-609926?style=for-the-badge&logo=gitea&logoColor=white" alt="Gitea">
 </p>
 
-**Cloud, web and desktop**
+**Web and desktop**
 
 <p>
-  <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge" alt="Microsoft Azure">
   <img src="https://img.shields.io/badge/Windows-0067B8?style=for-the-badge" alt="Windows">
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare">
   <img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" alt="Caddy">
